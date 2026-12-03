@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MTL | Stay Connected</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="top-bar">
+ <div class="container d-flex justify-content-between align-items-center flex-wrap">
+  <ul class="nav">
+   <li class="nav-item"><a class="nav-link active" href="index.html">Personal</a></li>
+   <li class="nav-item"><a class="nav-link" href="business.html">Business</a></li>
+   <li class="nav-item"><a class="nav-link" href="offers.html">Offers</a></li>
+   <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+   <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+  </ul>
+  <div class="social-links">
+   <a href="https://www.facebook.com/" target="_blank" rel="noopener"><i class="fa-brands fa-facebook"></i></a>
+   <a href="https://www.linkedin.com/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i></a>
+   <a href="https://www.tiktok.com/" target="_blank" rel="noopener"><i class="fa-brands fa-tiktok"></i></a>
+   <a href="https://twitter.com/" target="_blank" rel="noopener"><i class="fa-brands fa-twitter"></i></a>
+   <a href="https://www.whatsapp.com/" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i></a>
+   <a href="https://www.youtube.com/" target="_blank" rel="noopener"><i class="fa-brands fa-youtube"></i></a>
+  </div>
+ </div>
+</div>
+
+<nav class="navbar navbar-expand-lg main-nav">
+ <div class="container">
+  <a class="brand navbar-brand" href="#"><span class="brand-mark"><i class="fa-solid fa-tower-cell"></i></span><span>MTL<small>CONNECTING MALAWI</small></span></a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+  <div class="collapse navbar-collapse" id="mainMenu">
+   <ul class="navbar-nav ms-auto">
+    <li class="nav-item"><a class="nav-link" href="#offers">Products <i class="fa-solid fa-chevron-down ms-1 small"></i></a></li>
+    <li class="nav-item"><a class="nav-link" href="#support">Support <i class="fa-solid fa-chevron-down ms-1 small"></i></a></li>
+    <li class="nav-item"><a class="nav-link" href="#downloads">Downloads <i class="fa-solid fa-chevron-down ms-1 small"></i></a></li>
+    <li class="nav-item"><a class="nav-link" href="#portal">My Portal <i class="fa-solid fa-chevron-down ms-1 small"></i></a></li>
+   </ul>
+  </div>
+ </div>
+</nav>
+
+<!-- FIRST CAROUSEL: HERO SLIDER -->
+<section id="mtlCarousel" class="carousel slide carousel-fade hero-carousel" data-bs-ride="carousel" data-bs-interval="4500" data-bs-pause="hover">
+ <div class="carousel-indicators">
+  <button type="button" data-bs-target="#mtlCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+  <button type="button" data-bs-target="#mtlCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+  <button type="button" data-bs-target="#mtlCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+ </div>
+ <div class="carousel-inner">
+  <div class="carousel-item active">
+   <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1800&q=85" alt="Person using a laptop">
+   <div class="hero-caption"><h1>Stay Connected with MTL</h1><p>Reliable voice, data and communication services to help you stay connected with family, friends and business across Malawi.</p><a href="#offers" class="btn-mtl">EXPLORE OUR SERVICES</a></div>
+  </div>
+  <div class="carousel-item">
+   <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1800&q=85" alt="Smartphone technology">
+   <div class="hero-caption"><h1>More Ways to Connect</h1><p>Discover convenient mobile and internet solutions designed to keep you connected wherever life takes you.</p><a href="#offers" class="btn-mtl">VIEW OUR OFFERS</a></div>
+  </div>
+  <div class="carousel-item">
+   <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1800&q=85" alt="People working together">
+   <div class="hero-caption"><h1>Powering Your Business</h1><p>Communication solutions that help organisations work smarter, serve customers and grow.</p><a href="#business" class="btn-mtl">DISCOVER BUSINESS</a></div>
+  </div>
+ </div>
+ <button class="carousel-control-prev" type="button" data-bs-target="#mtlCarousel" data-bs-slide="prev"><span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Previous</span></button>
+ <button class="carousel-control-next" type="button" data-bs-target="#mtlCarousel" data-bs-slide="next"><span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Next</span></button>
+</section>
+
+<!-- SECOND CAROUSEL: MULTI-CARD OFFERS -->
+<main class="offers-section" id="offers">
+ <div class="container">
+  <div class="offers-heading"><h2 class="section-title">Hot Offers</h2><p>Explore our services and connectivity solutions.</p></div>
+  <div class="offer-carousel">
+   <button class="offer-btn prev-btn" id="prevBtn" type="button" aria-label="Previous offers"><i class="fa-solid fa-chevron-left"></i></button>
+   <div class="offer-viewport" id="offerViewport">
+    <div class="offer-track" id="offerTrack">
+     <article class="offer-slide"><div class="card offer-card"><img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=80" alt="Smartphone"><div class="card-body"><h3>Voice Services</h3><p>Stay in touch with the people who matter through convenient voice communication services.</p><a href="#contact" class="btn btn-success rounded-pill px-4">Learn More</a></div></div></article>
+     <article class="offer-slide"><div class="card offer-card"><img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=80" alt="Internet servers"><div class="card-body"><h3>Internet &amp; Data</h3><p>Explore connectivity options for browsing, communication and everyday digital needs.</p><a href="#contact" class="btn btn-success rounded-pill px-4">Learn More</a></div></div></article>
+     <article class="offer-slide" id="business"><div class="card offer-card"><img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=80" alt="Business meeting"><div class="card-body"><h3>Business Solutions</h3><p>Communication and technology solutions to support businesses and organisations.</p><a href="#contact" class="btn btn-success rounded-pill px-4">Learn More</a></div></div></article>
+     <article class="offer-slide"><div class="card offer-card"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80" alt="Digital technology"><div class="card-body"><h3>Digital Services</h3><p>Discover digital services that make communication and daily activities easier.</p><a href="#contact" class="btn btn-success rounded-pill px-4">Learn More</a></div></div></article>
+     <article class="offer-slide"><div class="card offer-card"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80" alt="Global network"><div class="card-body"><h3>Network Services</h3><p>Enjoy communication services designed to connect people and organisations.</p><a href="#contact" class="btn btn-success rounded-pill px-4">Learn More</a></div></div></article>
+     <article class="offer-slide"><div class="card offer-card"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80" alt="Modern office"><div class="card-body"><h3>Corporate Packages</h3><p>Find communication packages suitable for your company's needs.</p><a href="#contact" class="btn btn-success rounded-pill px-4">Learn More</a></div></div></article>
+    </div>
+   </div>
+   <button class="offer-btn next-btn" id="nextBtn" type="button" aria-label="Next offers"><i class="fa-solid fa-chevron-right"></i></button>
+  </div>
+  <div class="offer-dots" id="offerDots" aria-label="Choose offer position"></div>
+ </div>
+</main>
+
+<footer id="about">
+ <div class="container">
+  <div class="row g-4">
+   <div class="col-md-4"><h5>About MTL</h5><p class="small text-light">MTL is committed to connecting people, communities and businesses through communication services.</p></div>
+   <div class="col-md-4" id="support"><h5>Quick Links</h5><a href="#">Home</a><a href="#offers">Products &amp; Services</a><a href="#business">Business Solutions</a><a href="#downloads" id="downloads">Downloads</a></div>
+   <div class="col-md-4" id="contact"><h5>Contact Us</h5><a href="mailto:info@example.com"><i class="fa-regular fa-envelope me-2"></i>Email us</a><a href="#contact"><i class="fa-solid fa-phone me-2"></i>Customer support</a><a href="#portal" id="portal"><i class="fa-solid fa-user me-2"></i>My Portal</a></div>
+  </div>
+  <div class="footer-bottom d-flex justify-content-between flex-wrap gap-2"><span>© By prince Kasambala.</span><span>Connecting Malawi</span></div>
+ </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="MTL.js"></script>
+</body>
+</html>

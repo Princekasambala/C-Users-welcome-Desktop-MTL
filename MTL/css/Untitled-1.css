@@ -1,0 +1,41 @@
+
+/* Functional Slider Styling */
+
+#tnmSlider {
+    position: relative;
+    overflow: hidden;
+}
+
+#tnmSlider .carousel-item {
+    min-height: 300px;
+}
+
+#tnmSlider .hero-section {
+    min-height: 300px;
+}
+
+#tnmSlider .hero-img {
+    height: 350px;
+    object-fit: cover;
+}
+
+#tnmSlider .carousel-control-prev,
+#tnmSlider .carousel-control-next {
+    width: 7%;
+}
+
+#tnmSlider .carousel-indicators button {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+@media (max-width: 768px) {
+    #tnmSlider .hero-img {
+        height: 220px;
+    }
+
+    #tnmSlider .hero-text h1 {
+        font-size: 2rem;
+    }
+}
